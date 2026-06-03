@@ -110,8 +110,6 @@ function updateBarChart(ss, summarySheet, dataRowCount) {
     .setOption('vAxis.title', '売上金額（円）')
     .setOption('legend', { position: 'none' })
     .setPosition(2, 5, 0, 0)                          // E2 の位置に配置
-    .setNumRows(dataRowCount + 1)
-    .setNumColumns(2)
     .build();
 
   summarySheet.insertChart(chart);
